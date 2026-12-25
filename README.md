@@ -37,26 +37,24 @@ The original manual lists example mixtures SC-1: NH₄OH:H₂O₂:H₂O = 1:1:5 
 
 ## Parameter	Observation / information
 
-Initial wafer surface condition	
 
-Contaminant types considered	
+| Parameter | Observation / Information |
+|---|---|
+| Initial wafer surface condition | Surface slightly rough with visible dust particles, organic residues and a thin native oxide layer. |
+| Contaminant types considered | Organic residues (oil/grease), particulate dust, metallic ions (e.g., Fe, Cu, Na⁺, K⁺) and native SiO₂. |
+| Solvent cleaning stage and purpose | RCA pre-clean using Acetone followed by Isopropyl Alcohol (IPA) to dissolve and remove oils, grease and organic contaminants. |
+| DI-water rinse purpose | Rinses away solvent traces and loose particles; minimizes ionic contamination. |
+| SC-1 stage purpose | SC-1 (NH₄OH : H₂O₂ : DI water, ~1:5:75, 75–80 °C) to remove organic residues and particulate contaminants. |
+| SC-2 stage purpose | SC-2 (HCl : H₂O₂ : DI water, ~1:6:75, 75–80 °C) to eliminate metallic ion contamination and further clean the wafer surface. |
+| Final rinse / drying method studied | Multiple DI-water rinses followed by spin drying (~3000 rpm, 1–2 min) or nitrogen blow drying. |
+| Visible surface change after cleaning | Surface appears clean, smooth and uniform with reduced particles and no visible stains. |
+| Safety controls identified | Use of chemical-resistant gloves, safety goggles, lab coat, fume hood, proper chemical labelling, waste segregation and emergency procedures. |
 
-Solvent cleaning stage and purpose	
 
-DI-water rinse purpose	
-
-SC-1 stage purpose	
-
-SC-2 stage purpose	
-
-Final rinse / drying method studied	
-
-Visible surface change after cleaning	
-
-Safety controls identified	
 
 ## Output to be attached
-A process-flow diagram of the studied cleaning sequence, with each stage labelled by its purpose. Add before/after wafer photographs if provided by the instructor.
+<img width="1774" height="887" alt="file_0000000092b88211ab64974557125b88" src="https://github.com/user-attachments/assets/438c0ff7-45b3-47d2-8c3a-b4dfcd6ea7af" />
+
 
 ## Result
 The purpose, sequence and safety requirements of wet silicon-wafer cleaning were studied, and the functions of the major cleaning stages were documented.
